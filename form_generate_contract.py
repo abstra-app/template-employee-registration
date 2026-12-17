@@ -7,7 +7,7 @@ from abstra.forms import (
 from abstra.common import get_persistent_dir
 from datetime import date
 from unidecode import unidecode
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from docx import Document
 from loguru import logger
 import pypandoc
